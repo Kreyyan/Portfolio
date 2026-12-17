@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Animation and Drawing Portfolio">
+    <title>Animation & Drawing Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="nav wrap">
+            <a href="#home" class="logo">ANIMATION<span>.</span></a>
+
+            <button class="menu-toggle" aria-label="Toggle navigation">
+                ☰
+            </button>
+
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#gallery">My Work</a>
+                <a href="#about">About</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="wrap hero-inner">
+
+            <p class="eyebrow">CREATIVE WORK COLLECTION</p>
+
+            <h1>
+                Animation &<br>
+                <span>Drawing Portfolio</span>
+            </h1>
+
+            <p>
+                A collection of animation exercises, drawing activities,
+                and creative works completed throughout the course.
+            </p>
+
+            <a href="#gallery" class="primary-button">
+                Explore My Work →
+            </a>
+
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section wrap" id="gallery">
+
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">MY CREATIVE WORKS</p>
+                <h2>Work Gallery</h2>
+            </div>
+
+            <p class="gallery-intro">
+                A collection of my animation projects,
+                drawing exercises, and class activities.
+            </p>
+        </div>
+
+      
+<div class="gallery-grid">
+
+    <!-- 1. Pre-assessment -->
+    <article class="work-card" data-category="drawing">
+        <a href="img/Pre%20assessment.jpg" target="_blank" class="work-image">
+            <img src="img/Pre%20assessment.jpg" alt="Pre-assessment">
+        </a>
+        <div class="work-info">
+            <span>DRAWING EXERCISE</span>
+            <h3>Pre-assessment</h3>
+            <p>Initial drawing and observation exercise.</p>
+        </div>
+    </article>
+
+    <!-- 2. Activity 1 (Module) -->
+    <article class="work-card" data-category="activity">
+        <a href="img/Activity%201(Module).jpg" target="_blank" class="work-image">
+            <img src="img/Activity%201(Module).jpg" alt="Activity 1 Module">
+        </a>
+        <div class="work-info">
+            <span>CLASS ACTIVITY</span>
+            <h3>Activity 1 (Module)</h3>
+            <p>Work completed for the first module activity.</p>
+        </div>
+    </article>
+
+    <!-- 3. Self-check -->
+    <article class="work-card" data-category="drawing">
+        <a href="img/Self%20check.png" target="_blank" class="work-image">
+            <img src="img/Self%20check.png" alt="Self-check">
+        </a>
+        <div class="work-info">
+            <span>DRAWING EXERCISE</span>
+            <h3>Self-check</h3>
+            <p>Drawing practice and self-assessment activity.</p>
+        </div>
+    </article>
+
+    <!-- 4. Bouncing Ball -->
+    <article class="work-card" data-category="animation">
+        <div class="work-media">
+            <video controls preload="metadata">
+                <source src="img/Bouncing-ball.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="work-info">
+            <span>ANIMATION EXERCISE</span>
+            <h3>Bouncing Ball</h3>
+            <p>A basic animation exercise demonstrating ball movement.</p>
+        </div>
+    </article>
+
+    <!-- 5. 2D Part 1 -->
+    <article class="work-card" data-category="animation">
+        <div class="work-media">
+            <video controls preload="metadata">
+                <source src="img/2D%20part%201.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="work-info">
+            <span>2D ANIMATION</span>
+            <h3>2D Part 1</h3>
+            <p>First part of the 2D animation exercise.</p>
+        </div>
+    </article>
+
+    <!-- 6. 2D Part 2 -->
+    <article class="work-card" data-category="animation">
+        <div class="work-media">
+            <video controls preload="metadata">
+                <source src="img/2D%20part%202.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="work-info">
+            <span>2D ANIMATION</span>
+            <h3>2D Part 2</h3>
+            <p>Second part of the 2D animation exercise.</p>
+        </div>
+    </article>
+
+    <!-- 7. 2D Part 3 -->
+    <article class="work-card" data-category="animation">
+        <div class="work-media">
+            <video controls preload="metadata">
+                <source src="img/2D%20part%203.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="work-info">
+            <span>2D ANIMATION</span>
+            <h3>2D Part 3</h3>
+            <p>Third part of the 2D animation exercise.</p>
+        </div>
+    </article>
+
+</div>
+
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="wrap about-inner">
+
+            <div>
+                <p class="eyebrow">ABOUT THIS PORTFOLIO</p>
+                <h2>Practice, Process,<br>and Progress.</h2>
+            </div>
+
+            <p>
+                This portfolio showcases selected animation exercises,
+                drawing activities, and creative outputs completed
+                throughout the course. It serves as a collection of
+                learning experiences, techniques, and creative work.
+            </p>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="wrap footer-inner">
+            <span>Animation & Drawing Portfolio</span>
+            <a href="#home">Back to Top ↑</a>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
